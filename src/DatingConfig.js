@@ -371,7 +371,7 @@ const DatingConfig = {
     },*/
   ],
   contactUsPhoneNumber: '+16504859694',
-  IAP_SHARED_SECRET: 'REMOVED_SECRET',
+  IAP_SHARED_SECRET: '' // legacy native secret removed; configure securely if this archive is revived,
   IAP_SKUS: Platform.select({
     ios: [
       'com.instaswipey.FreeTrial.InstaswipeyAutoRenewableSubscriptionByMonth',
